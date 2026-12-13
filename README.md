@@ -123,3 +123,4 @@ Export the points to a points file and keep the drawing's point database togethe
 MicroSurvey CAD is a commercial product of MicroSurvey Software Inc. Windows, DWG, and DXF are trademarks or formats of their respective owners. Feature names and menu paths reflect current releases and may differ slightly between versions.
 
 <!-- m:70260ef078 -->
+
